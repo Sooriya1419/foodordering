@@ -1,0 +1,17 @@
+.cart-item-view{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2psx;
+}
+
+.no-cart-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.re-move{
+    background-color: aqua;
+    color: black;
+}
