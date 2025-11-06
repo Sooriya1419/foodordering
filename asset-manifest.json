@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/foodoredering/static/css/main.3faa7c43.css",
+    "main.js": "/foodoredering/static/js/main.524b1632.js",
+    "static/js/453.3741f266.chunk.js": "/foodoredering/static/js/453.3741f266.chunk.js",
+    "static/media/login.jpg": "/foodoredering/static/media/login.3bc980629264d93eba2c.jpg",
+    "static/media/food.jpg": "/foodoredering/static/media/food.18db4c8b185dc9ee068f.jpg",
+    "index.html": "/foodoredering/index.html",
+    "main.3faa7c43.css.map": "/foodoredering/static/css/main.3faa7c43.css.map",
+    "main.524b1632.js.map": "/foodoredering/static/js/main.524b1632.js.map",
+    "453.3741f266.chunk.js.map": "/foodoredering/static/js/453.3741f266.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3faa7c43.css",
+    "static/js/main.524b1632.js"
+  ]
+}
